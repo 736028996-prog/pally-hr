@@ -131,6 +131,7 @@
             <div class="me-ava">${avDoodle()}</div>
             <div><div class="me-name">${DB.company.owner}</div><div class="me-role">${DB.company.role}</div></div>
           </div>
+          <a class="project-return" href="https://yexinai.com/projects/">返回项目 ↗</a>
         </div>
       </header>`;
   }
