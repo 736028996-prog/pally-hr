@@ -53,7 +53,7 @@ app.js        路由、视图渲染、座位与卡片抽屉、聊天规则引擎
 ## 后台底座
 
 人事业务的后端参考的是开源项目 [Horilla HRMS](https://github.com/horilla-opensource/horilla)（Django，员工、招聘、考勤、薪酬、绩效齐全，自带 REST API）。
-本项目对应的 fork：[736028996-prog/horilla](https://github.com/736028996-prog/horilla)。
+本项目对应的 fork：[736028996-prog/horilla-hr](https://github.com/736028996-prog/horilla-hr)。
 
 目前这个 demo 和 Horilla 还没有接线，下一步是把 `data.js` 换成一个 `api.js`，逐模块读 Horilla 的接口：
 
