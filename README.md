@@ -1,8 +1,8 @@
-# HR 搭子 · AI 人事工作台 Demo
+# Pally · AI 人事工作台 Demo
 
 一个可以直接点开就会动的 AI 人事工作台前端 demo：AI 对话、AI 同事、待办审批、企业人才库、员工与招聘管理都在同一个工作台里。
 
-- **在线 demo**：https://736028996-prog.github.io/hr-banzi/
+- **在线 demo**：https://736028996-prog.github.io/pally-hr/
 - **全部为示例数据**，没有后端，刷新即恢复初始状态；不收集任何信息。
 - 视觉与信息结构参照了好朋友黄锡源的 [HR 搭档](https://www.huangxiyuan.net/projects/hr-studio) 项目，按他的授权照着改的展示稿；代码、文案与插画都是本项目自己写的，没有复制对方的源码或截图。
 
@@ -24,7 +24,7 @@
 不需要构建，任何静态服务器都行：
 
 ```bash
-cd hr-banzi
+cd pally-hr
 python3 -m http.server 8000
 # 打开 http://127.0.0.1:8000
 ```

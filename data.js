@@ -1,4 +1,4 @@
-/* HR 搭子 · 示例数据（全部为虚构，仅供 demo 展示） */
+/* Pally · 示例数据（全部为虚构，仅供 demo 展示） */
 window.DB = {
   company: { name: '云朵科技', tag: '示例工作区', owner: '沈禾', role: '人力资源负责人', date: '2026年11月24日 星期二' },
 
@@ -57,10 +57,10 @@ window.DB = {
   ],
 
   coworkers: [
-    { id: 'c1', name: '寻访搭子', desc: '新岗位匹配人才库', trigger: '发布新岗位时 · 每日 09:00 定时扫描', how: '扫描库内银牌与过往人选，生成推荐名单待你确认', prefs: 1, pending: 3, runs: 0, look: 1 },
-    { id: 'c2', name: '面试搭子', desc: '自动排期与超时催评', trigger: '进入面试阶段 · 面后满 24h 未填反馈', how: '避开日程冲突生成排期建议，超时自动生成催评待办', prefs: 1, pending: 2, runs: 0, look: 2 },
-    { id: 'c3', name: '初筛搭子', desc: '简历核对要求与薪资预算', trigger: '导入简历或新增候选人时自动运行', how: '提取技能证据并对比岗位预算（仅作标记，不自动淘汰）', prefs: 1, pending: 0, runs: 12, look: 3 },
-    { id: 'c4', name: '核薪搭子', desc: '月度薪资草稿与异动复核', trigger: '每月核薪期 · 新增调薪或培训逾期时', how: '只读扫描未确认薪资草稿、调薪申请与逾期事项并提醒复核', prefs: 1, pending: 2, runs: 4, look: 4 }
+    { id: 'c1', name: '寻访搭档', desc: '新岗位匹配人才库', trigger: '发布新岗位时 · 每日 09:00 定时扫描', how: '扫描库内银牌与过往人选，生成推荐名单待你确认', prefs: 1, pending: 3, runs: 0, look: 1 },
+    { id: 'c2', name: '面试搭档', desc: '自动排期与超时催评', trigger: '进入面试阶段 · 面后满 24h 未填反馈', how: '避开日程冲突生成排期建议，超时自动生成催评待办', prefs: 1, pending: 2, runs: 0, look: 2 },
+    { id: 'c3', name: '初筛搭档', desc: '简历核对要求与薪资预算', trigger: '导入简历或新增候选人时自动运行', how: '提取技能证据并对比岗位预算（仅作标记，不自动淘汰）', prefs: 1, pending: 0, runs: 12, look: 3 },
+    { id: 'c4', name: '核薪搭档', desc: '月度薪资草稿与异动复核', trigger: '每月核薪期 · 新增调薪或培训逾期时', how: '只读扫描未确认薪资草稿、调薪申请与逾期事项并提醒复核', prefs: 1, pending: 2, runs: 4, look: 4 }
   ],
 
   skills: [
